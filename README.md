@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:162238,100:C9A227&height=175&section=header&text=MUHAMMAD%20HUZAINI&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20(Networks%20%26%20Security)%20%E2%80%A2%20UTM&descSize=16&descColor=E2E8F0&descAlignY=60&animation=fadeIn" alt="Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F19,50:162238,100:C9A227&height=180&section=header&text=MUHAMMAD%20HUZAINI&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Computer%20Science%20%7C%20Networks%20and%20Security%20%7C%20UTM&descSize=16&descColor=E2E8F0&descAlignY=60" alt="Header Banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=D4AF37&center=true&vCenter=true&width=720&height=42&lines=Aspiring+Cybersecurity+%26+AI+Engineer...;Computer+Science+(Networks+%26+Security)+%40+UTM...;Building+Privacy-Focused+NLP+%26+Automation+Tools...;Open+to+Learning%2C+Building+%26+Collaborating..." alt="Animated Typing Headline" />
 
@@ -28,14 +28,6 @@
 - 💬 Ask me about **Python, C++, NLP / Named Entity Recognition, and Automation**
 - 📍 Based in **Johor Bahru, Malaysia**
 - 🎯 Goal: **Building secure, intelligent, and practical software systems**
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=huz747-cyber&theme=tokyonight&no-bg=true&margin-w=6&margin-h=6&column=6" alt="GitHub Trophies" />
-</div>
 
 ---
 
@@ -86,16 +78,21 @@
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=huz747-cyber&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D4AF37&icon_color=38BDF8&text_color=E2E8F0&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huz747-cyber&layout=compact&hide_border=true&bg_color=0D1117&title_color=D4AF37&text_color=E2E8F0&langs_count=6" alt="Top Languages" />
+<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huz747-cyber&theme=tokyonight" alt="Profile Summary" />
+
+<br/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=huz747-cyber&theme=tokyonight" alt="GitHub Stats" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=huz747-cyber&theme=tokyonight&utcOffset=8" alt="Productive Time" />
+
+<br/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=huz747-cyber&theme=tokyonight" alt="Repos per Language" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=huz747-cyber&theme=tokyonight" alt="Most Commit Language" />
 
 <br/>
 
 <img width="68%" src="https://streak-stats.demolab.com?user=huz747-cyber&hide_border=true&background=0D1117&ring=D4AF37&fire=38BDF8&currStreakLabel=D4AF37&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
-
-<br/>
-
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=huz747-cyber&theme=tokyonight" alt="Profile Summary" />
 
 </div>
 
@@ -105,9 +102,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/huz747-cyber/huz747-cyber/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/huz747-cyber/huz747-cyber/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/huz747-cyber/huz747-cyber/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/huz747-cyber/huz747-cyber/blob/output/github-contribution-grid-snake-dark.svg?raw=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/huz747-cyber/huz747-cyber/blob/output/github-contribution-grid-snake.svg?raw=true" />
+    <img alt="GitHub contribution grid snake animation" src="https://github.com/huz747-cyber/huz747-cyber/blob/output/github-contribution-grid-snake-dark.svg?raw=true" />
   </picture>
 </div>
 
